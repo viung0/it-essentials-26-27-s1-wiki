@@ -1,11 +1,10 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
-
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
-|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Naam                | Rol     | Eerste verschijning |
+| ------------------- | ------- | ------------------- |
+| The Nerevarine      | VUL AAN | VUL AAN             |
+| Dagoth Ur           | VUL AAN | VUL AAN             |
+| The Hero of Kvatch  | VUL AAN | VUL AAN             |
+| Mankar Camoran      | VUL AAN | VUL AAN             |
+| The Last Dragonborn | VUL AAN | VUL AAN             |
+| Alduin              | VUL AAN | VUL AAN             |
