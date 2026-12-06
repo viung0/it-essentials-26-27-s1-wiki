@@ -1,0 +1,3 @@
+# Daedric Princes
+
+De Daedric Princes zijn machtige bovennatuurlijke wezens uit het universum van The Elder Scrolls. Ze behoren tot de sterkste entiteiten in Tamriel en wonen voornamelijk in hun eigen dimensies, die samen bekendstaan als Oblivion. Elke Daedric Prince heeft een eigen persoonlijkheid, macht en domein. Zo staat Mehrunes Dagon, die voorkomt in TESIV:Oblivion voor vernietiging en verandering, terwijl bijvoorbeeld Sheogorath de Prince van waanzin en chaos is.
